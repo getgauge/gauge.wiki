@@ -2,6 +2,12 @@ Gauge can be installed by
 * [Download Executables](http://getgauge.io/download)
 * Fork on Github
 
+Prerequisite Tools
+* go
+* Mercurial (hg)
+* bazaar (bzr)
+install them and add it to PATH
+
 Gauge uses submodules. So issue the following commands before you attempt to build
 
 ```
