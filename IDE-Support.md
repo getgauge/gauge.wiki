@@ -4,6 +4,7 @@
 |:-----:|:-------------:|:----------------:|:------------------:|:----------------------:|
 |Autocomplete|Yes|Yes|No|No|
 |Autocomplete - Parameter|Yes|No|No|No|
+|Autocomplete - Tags|No|No|No|No|
 |Syntax Highlighting|Yes|Yes|No|No|
 |GoTo Definition|Yes|Yes|No|No|
 |QuickFix|Yes|Yes|No|No|
