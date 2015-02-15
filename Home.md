@@ -46,7 +46,7 @@ Check out the **[Talk to us] (http://github.com/getgauge/gauge/wiki/Talk-to-us)*
 [roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
 [contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
 
-[techdocs]:http://getgauge.io/documentation/getting_started/creating_a_gauge_project.html
+[techdocs]:http://getgauge.io/documentation/user/current/getting_started/creating_a_gauge_project.html
 [setup]:https://github.com/getgauge/gauge/wiki/Setting-up-Gauge
 [roadmap]:http://github.com/getgauge/gauge/wiki/Product-Roadmap
 [contributing]:http://github.com/getgauge/gauge/wiki/Contributing
