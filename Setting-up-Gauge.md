@@ -1,21 +1,29 @@
 Gauge can be installed by
-* [Download Executables](http://getgauge.io/download)
-* Fork on Github
+* [Downloading Executables](http://getgauge.io/download)
+* Building from source
 
-Prerequisite Tools
-* go
-* Mercurial (hg)
-* bazaar (bzr)
-install them and add it to PATH
+####Prerequisite Tools
+* [golang](http://golang.org/)
 
-Gauge uses submodules. So issue the following commands before you attempt to build
+Ensure golang dev environment is setup. [GOPATH](https://golang.org/doc/code.html#GOPATH) environment variable should be set. Add ```$GOPATH/bin``` to ```$PATH```
+
+* Clone the [gauge repository](https://github.com/getgauge/gauge.git) to ```$GOPATH/src/github.com/getgauge/gauge```
+
+* Gauge uses submodules. So issue the following commands before you attempt to build
 
 ```
   git submodule init
   git submodule update
 ```
 
-Gauge uses [godep](https://github.com/tools/godep) to manage Go dependencies. To fetch all dependencies run
+* Gauge uses [godep](https://github.com/tools/godep) to manage Go dependencies.
+Install godep by running 
+
+````
+go get github.com/tools/godep
+````
+
+* To fetch all dependencies, in the gauge repository run
 
 ````
 go get github.com/tools/godep
