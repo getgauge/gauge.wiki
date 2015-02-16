@@ -1,6 +1,6 @@
 # Welcome to Gauge
 
-Gauge is a light weight cross-platform BDD style test automation tool. It provides the ability to author test cases in the business language.
+Gauge is a light weight cross-platform test automation tool. It provides the ability to author test cases in the business language.
 
 Gauge champions the idea of **living/executable documentation**.
 
@@ -16,7 +16,7 @@ Some of its key features include:
 Certain features of Gauge makes it stand unique amongst others. 
 
 *	Consistent Cross Platform/Language Support
-* Business Language Tests : Supports the concept of executable documentation
+*       Business Language Tests : Supports the concept of executable documentation
 *	Open Source, so it could be shared freely and improved by others as well
 *	Simple, Flexible and Rich Syntax
 *	Helps you create Maintainable and Understandable test suites
