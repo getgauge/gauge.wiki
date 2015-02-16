@@ -1,4 +1,5 @@
 We want to make the users and contributors to connect with us easily. You can reach us on these channels: 
 
-* Google Groups   : getgauge@googlegroups.com
-* Raise issues at : [Github Issues](https://github.com/getgauge/gauge/issues)
+* Email us     : getgauge@googlegroups.com
+* Raise issues  : [Github Issues](https://github.com/getgauge/gauge/issues)
+* Discussion forum : [Google group](https://groups.google.com/forum/#!forum/getgauge)
