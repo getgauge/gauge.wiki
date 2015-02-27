@@ -1,1 +1,1 @@
-Gauge is an open source project, sponsored by ThoughtWorks Inc. under the GPL License, Version 3.0. The current version of Gauge is 0.0.2. 
+Gauge is an open source project, sponsored by ThoughtWorks Inc. under the GPL License, Version 3.0.
