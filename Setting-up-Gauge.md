@@ -2,6 +2,9 @@ Gauge can be installed by
 * [Downloading Executables](http://getgauge.io/download)
 * Building from source
 
+
+# Building from source
+
 ####Prerequisite Tools
 * [golang](http://golang.org/)
 
@@ -30,8 +33,7 @@ go get github.com/tools/godep
 godep restore
 ````
 
-Building
-----------
+##Building
 
 ````
 go run build/make.go
@@ -39,11 +41,10 @@ go run build/make.go
 
 This will generate gauge in the bin directory
 
-Running Tests
--------------
+## Running Tests
 
 ````
-go test
+go test -v ./...
 ````
 or 
 ````
@@ -54,8 +55,7 @@ With Test coverage
 go run build/make.go --test --coverage
 ````
 
-Installing
-------------
+## Installing
 
 ###MacOS and Linux
 
