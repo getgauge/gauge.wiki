@@ -1,6 +1,12 @@
 This is a quick 10 minutes tutorial to Gauge. We will write tests to see if the Google Knowledge Graph returns the correct answer for the query "US president".
+# Contents
+[0. Prerequisites](#prerequisites)  
+[1. Installation](#installation)  
+[2. Creating a Project](#projectCreation)  
+[3. Converting to Knowledge Graph testing project](#projectEnhancement)  
 
-# 0. Prerequisites
+
+# <a name="prerequisites"></a>0. Prerequisites
 We will be using Java for this tutorial. Please make sure you have the following tools/softwares installed on your system.
 
 1. [JDK 6+](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
@@ -9,7 +15,7 @@ We will be using Java for this tutorial. Please make sure you have the following
 
 **Note:** Gauge also supports C# and Ruby apart from Java.
 
-# 1. Installation
+# <a name="installation"></a>1. Installation
 
 **1.1 Installing Gauge**
 
@@ -28,7 +34,7 @@ gauge --install java
 
 You need to install [Gauge](https://plugins.jetbrains.com/plugin/7535?pr=) plugin in IntelliJ. For step-by-step instructions, [click here](http://getgauge.io/documentation/user/current/ide_support/intellij_idea.html).
 
-# 2. Creating a Project
+# <a name="projectCreation"></a>2. Creating a Project
 
 **2.1 Creating Gauge project using Maven in IntelliJ**
 
@@ -63,7 +69,7 @@ gauge specs
 
 * Open `hello_world.spec` file in the specs folder.
 
-# 3. Converting to Knowledge Graph testing project.
+# <a name="projectEnhancement"></a>3. Converting to Knowledge Graph testing project
 
 Just a reminder, we want to test if Google Knowledge Graph returns the correct answer for the query "US President".
 
