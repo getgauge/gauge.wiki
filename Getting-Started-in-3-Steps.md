@@ -21,7 +21,23 @@ We will be using Java for this tutorial. Please make sure you have the following
 
 To install Gauge, just go to [Gauge downloads page](http://getgauge.io/download.html), download the relevant installer and install.
 
-The installer should also add `gauge` command to your system's `PATH` variable. To verify, go to Terminal (or Command Prompt if you are on Windows) and type the command `gauge`. If it shows an error message like `command not found`, add gauge to your `PATH`.
+The installer should also add `gauge` command to your system's `PATH` variable. 
+
+To verify, go to Terminal (or Command Prompt if you are on Windows) and type the below command 
+```
+gauge -v
+```
+It should print out the current version of gauge:
+```
+Gauge version: 0.1.5
+
+Plugins
+-------
+No plugins found
+Plugins can be installed with `gauge --install {plugin-name}`
+```
+
+If it shows an error message like `command not found`, try adding gauge to your `PATH`.
 
 **1.2 Installing Language Plugin**
 
