@@ -29,7 +29,7 @@ gauge -v
 ```
 It should print out the current version of gauge:
 ```
-Gauge version: 0.1.5
+Gauge version: 0.1.7
 
 Plugins
 -------
