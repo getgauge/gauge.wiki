@@ -12,16 +12,16 @@
 |Concepts (Autocomplete)|Yes|Yes|No|No|Yes|
 |Concepts (GoToDefn)|Yes|Yes|No|No|No|
 |Concepts (QuickFix)|No|No|No|No|No|
-|Concepts (Extract To)|No|No|No|No|No|
-|Refactor (Rename/Rephrase)|Yes|No|No|No|No|
+|Concepts (Extract To)|Yes|No|No|No|No|
+|Refactor (Rename/Rephrase)|Yes|Yes|No|No|No|
 |Execution - Single Spec|Yes|Yes|No|No|Yes|
 |Execution - Scenario|Yes|Yes|No|No|No|
 |Execution - Tagged|Yes|No|No|No|No|
 |Execution - Environment Specific|Yes|No|No|No|No|
 |Execution - Parallel|Yes|No|No|No|No|
-|Execution - Debugging|Yes|No|No|No|No|
+|Execution - Debugging|Yes|Yes|No|No|No|
 |HTML Preview|Yes|No|No|No|No|
-|Manage Gauge Plugins|No|No|No|No|No|
-|File Template - Spec|Yes|No|No|No|No|
-|File Template - Concept|Yes|No|No|No|No|
+|Manage Gauge Plugins|Yes|Yes|No|No|No|
+|File Template - Spec|Yes|Yes|No|No|No|
+|File Template - Concept|Yes|Yes|No|No|No|
 |Live Template|Yes|No|No|No|No|
