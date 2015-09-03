@@ -25,3 +25,5 @@
 |File Template - Spec|Yes|Yes|No|No|No|
 |File Template - Concept|Yes|Yes|No|No|No|
 |Live Template|Yes|No|No|No|No|
+
+<sup>*</sup>Development not yet started.
