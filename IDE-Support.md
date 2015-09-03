@@ -26,4 +26,4 @@
 |File Template - Concept|Yes|Yes|No|No|No|
 |Live Template|Yes|No|No|No|No|
 
-<sup>*</sup> Development yet to be started. Community contributions are welcomed!
+<sup>*</sup> Development yet to be started. Community contributions are welcome!
