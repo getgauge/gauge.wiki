@@ -81,10 +81,6 @@ OPTIONAL: If you want to run specifications from terminal, navigate to the proje
 gauge specs
 ```
 
-**2.3 Diving into specifications**
-
-* Open `hello_world.spec` file in the specs folder.
-
 # <a name="projectEnhancement"></a>3. Converting to Knowledge Graph testing project
 
 Just a reminder, we want to test if Google Knowledge Graph returns the correct answer for the query "US President".
