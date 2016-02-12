@@ -1,6 +1,6 @@
 # Feature Matrix
 
-| Features               | Java | C#   | Ruby | Python | JavaScript | Go   | Rust |
+| Features| Java | C#   | Ruby | Python | JavaScript | Go   | Rust |
 |-----------------------:|:----:|:----:|:----:|:------:|:----------:|:----:|:----:|
 | Initialize             | Yes  | Yes  | Yes  | Yes    | Yes        | Yes  | Yes  |
 | Templates              | Yes  | -    | -    | -      | -          | -    | -    |
