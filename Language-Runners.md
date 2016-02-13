@@ -8,7 +8,7 @@
 | Hooks                  | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Tagged hooks           | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Refactor               | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
-| Screenshot             | Yes       | Yes     | Yes       | Yes         | -       | -       | -         |
+| Screenshot             | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Custom screenshot hook | Yes       | Yes     | -         | -           | -       | -       | -         |
 | Step alias             | Yes       | Yes     | Yes       | -           | Yes     | -       | -         |
 | Data stores            | Yes       | Yes     | Yes       | Yes         | -       | -       | -         |
