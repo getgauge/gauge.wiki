@@ -10,7 +10,7 @@
 | Refactor               | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Screenshot             | Yes       | Yes     | Yes       | Yes         | -       | -       | -         |
 | Custom screenshot hook | Yes       | Yes     | -         | -           | -       | -       | -         |
-| Step alias             | Yes       | Yes     | Yes       | -           | -       | -       | -         |
+| Step alias             | Yes       | Yes     | Yes       | -           | Yes     | -       | -         |
 | Data stores            | Yes       | Yes     | Yes       | Yes         | -       | -       | -         |
 
 [1]: https://github.com/getgauge/gauge-java
