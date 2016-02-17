@@ -5,6 +5,7 @@
 | Initialize             | Yes       | Yes     | Yes       | Yes         | Yes     | Yes     | Yes       |
 | Templates              | Yes       | -       | -         | -           | -       | -       | -         |
 | Execution              | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
+| Sandboxed execution    | -         | Yes     | -         | -           | Yes     | -       | -         |
 | Hooks                  | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Tagged hooks           | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Refactor               | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
