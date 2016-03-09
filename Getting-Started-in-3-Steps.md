@@ -92,7 +92,7 @@ We will do this using Selenium web driver.
 <dependency>
 	<groupId>org.seleniumhq.selenium</groupId>
 	<artifactId>selenium-java</artifactId>
-	<version>2.47.1</version>
+	<version>2.52.0</version>
 </dependency>
 ```
 * Create a new specification called `knowledge_graph.spec` in the `specs` folder. Add the following lines to it.
