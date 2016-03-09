@@ -62,8 +62,8 @@ Let's create a 'Hello World' Gauge project.
 * Select the gauge archetype: `com.thoughtworks.gauge.maven:gauge-maven-plugin`.
 * If the archetype is not available, you can `Add Archetype` by entering the following details
  * GroupId: `com.thoughtworks.gauge.maven`
- * ArtifactId: `gauge-maven-plugin`
- * Version: `1.0.3` or the [latest version number](https://github.com/getgauge/gauge-maven-plugin/releases)
+ * ArtifactId: `gauge-archetype-java`
+ * Version: `1.0.1` or the [latest version number](http://search.maven.org/#search%7Cga%7C1%7Cgauge-archetype-java)
 ![Adding Gauge Maven Archetype](http://getgauge.io/documentation/user/current/ide_support/intellij-screenshots/creation/maven_add_archetype.png)
 * Once the correct archetype is selected, click Next. Enter GroupId and ArtifactId for the new Maven project and click Next.
  * GroupId: `com.thoughtworks.gauge.maven`
