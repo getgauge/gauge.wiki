@@ -1,5 +1,5 @@
 Gauge can be installed by
-* [Downloading Executables](http://getgauge.io/download)
+* [Downloading Executables](http://getgauge.io/get-started/index.html)
 * Building from source
 
 
