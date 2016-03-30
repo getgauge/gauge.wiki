@@ -29,7 +29,7 @@ gauge -v
 ```
 It should print out the current version of gauge:
 ```
-Gauge version: 0.1.7
+Gauge version: 0.3.2
 
 Plugins
 -------
@@ -62,15 +62,16 @@ Let's create a 'Hello World' Gauge project.
 * Select the gauge archetype: `com.thoughtworks.gauge.maven:gauge-maven-plugin`.
 * If the archetype is not available, you can `Add Archetype` by entering the following details
  * GroupId: `com.thoughtworks.gauge.maven`
- * ArtifactId: `gauge-archetype-java`
+ * ArtifactId: `gauge-archetype-selenium`
  * Version: `1.0.1` or the [latest version number](http://search.maven.org/#search%7Cga%7C1%7Cgauge-archetype-java)
-![Adding Gauge Maven Archetype](http://getgauge.io/documentation/user/current/ide_support/intellij-screenshots/creation/maven_add_archetype.png)
+![Adding Gauge Maven Archetype](http://getgauge.io/documentation/user/current/ide_support/intellij-screenshots/creation/maven_add_archetype_selenium.png)
 * Once the correct archetype is selected, click Next. Enter GroupId and ArtifactId for the new Maven project and click Next.
  * GroupId: `com.thoughtworks.gauge.maven`
  * ArtifactId: `GaugeSampleProject`
  * Version: `1.0-SNAPSHOT`
 * Verify the Maven settings and click Next.
 * Enter project name of your choice and click Finish. (It may take some time for Maven to create the project.)
+* Once Maven build is complete, restart IntelliJ. (File -> Invalidate Caches and Restart -> Just Restart)
 
 **2.2 Running Gauge Specifications**
 
@@ -87,14 +88,7 @@ Just a reminder, we want to test if Google Knowledge Graph returns the correct a
 
 We will do this using Selenium web driver.
 
-* Let's start by adding selenium web driver as a dependency. Go to `pom.xml` and the following lines in the `dependencies` section. Wait for some time for IntelliJ to resolve the dependencies.
-```
-<dependency>
-	<groupId>org.seleniumhq.selenium</groupId>
-	<artifactId>selenium-java</artifactId>
-	<version>2.52.0</version>
-</dependency>
-```
+* This project would now have selenium web driver as a dependency. 
 * Create a new specification called `knowledge_graph.spec` in the `specs` folder. Add the following lines to it.
 ```
 Google Knowledege Graph Specification
@@ -109,35 +103,23 @@ Google knowledge graph should return the name of US President
 ```
 * Create a new Java class called `GoogleTest` in `src/main/test/java` folder. Add the following code to it.
 ```
-import com.thoughtworks.gauge.AfterScenario;
-import com.thoughtworks.gauge.BeforeScenario;
 import com.thoughtworks.gauge.Step;
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChromeDriver;
 
 import static org.junit.Assert.assertEquals;
 
 public class GoogleTest {
 
-    private WebDriver driver;
-
-    @BeforeScenario
-    public void setup() {
-        //System.setProperty("webdriver.chrome.driver", "/path/to/chromedriver");
-        driver = new ChromeDriver();
-    }
-
     @Step("Navigate to <https://www.google.co.in>")
     public void navigateTo(String url) throws InterruptedException {
-        driver.get(url);
+        Driver.driver.get(url);
         Thread.sleep(2000);
     }
 
     @Step("Enter query <US President> in the search box and submit")
     public void enterQuery(String query) throws InterruptedException {
-        WebElement searchBox = driver.findElement(By.name("q"));
+        WebElement searchBox = Driver.driver.findElement(By.name("q"));
         searchBox.sendKeys(query);
         searchBox.submit();
         Thread.sleep(2000);
@@ -145,17 +127,20 @@ public class GoogleTest {
 
     @Step("The knowledge graph box should show <Barack Obama> as result")
     public void verifySearchResult(String resultString) {
-        WebElement result = driver.findElement(By.className("_eF"));
+        WebElement result = Driver.driver.findElement(By.className("_eF"));
         assertEquals(resultString, result.getText());
-    }
-
-    @AfterScenario
-    public void tearDown() {
-        driver.close();
-        driver.quit();
     }
 }
 ```
 * Right click on the `specs` folder and click `Run 'specifications'`.
-  * If the chrome driver is not on your system `PATH`, uncomment line 17 specify the path to your chrome driver.`System.setProperty("webdriver.chrome.driver", "/path/to/chromedriver");`
+  * This uses Firefox browser by default. If you want to use Chrome/IE, you can add the property below in `env/default/default.properties` to `CHROME` or `IE`.
+
+```
+BROWSER = <browser_name>
+```
+If you are using Chrome, make sure you have Chrome driver in PATH, or you can set it as below in `env/default/default.properties`. 
+```
+webdriver.chrome.driver = /path/to/chromedriver
+```
   * If the specifications still fail, increase the timeout in steps to 5000 or more.`Thread.sleep(5000);`
+  * You can also execute specs as `mvn clean install` in the project directory.
