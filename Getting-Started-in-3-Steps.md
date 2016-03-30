@@ -134,13 +134,12 @@ public class GoogleTest {
 ```
 * Right click on the `specs` folder and click `Run 'specifications'`.
   * This uses Firefox browser by default. If you want to use Chrome/IE, you can add the property below in `env/default/default.properties` to `CHROME` or `IE`.
+  
+  `BROWSER = <browser_name>`
+ 
+  If you are using Chrome, make sure you have Chrome driver in PATH, or you can set it as below in         `env/default/default.properties`. 
 
-```
-BROWSER = <browser_name>
-```
-If you are using Chrome, make sure you have Chrome driver in PATH, or you can set it as below in `env/default/default.properties`. 
-```
-webdriver.chrome.driver = /path/to/chromedriver
-```
+  `webdriver.chrome.driver = /path/to/chromedriver`
+
   * If the specifications still fail, increase the timeout in steps to 5000 or more.`Thread.sleep(5000);`
   * You can also execute specs as `mvn clean install` in the project directory.
