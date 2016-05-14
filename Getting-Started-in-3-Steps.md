@@ -19,7 +19,7 @@ We will be using Java for this tutorial. Please make sure you have the following
 
 **1.1 Installing Gauge**
 
-To install Gauge, just go to [Gauge downloads page](http://getgauge.io/download.html), download the relevant installer and install.
+To install Gauge, just go to [Gauge downloads page](http://getgauge.io/get-started), download the relevant installer and install.
 
 The installer should also add `gauge` command to your system's `PATH` variable. 
 
