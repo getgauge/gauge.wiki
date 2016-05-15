@@ -7,29 +7,29 @@ Gauge champions the idea of **living/executable documentation**.
 Some of its key features include:
 
 * A rich markup based on [markdown](https://en.wikipedia.org/wiki/Markdown)
-* Support for writing test code in any programming language. See [Test Code](http://getgauge.io/documentation/user/current/test_code/README.html) for currently supported languages.
-* A modular architecture with [plugin](http://getgauge.io/documentation/user/current/plugins/README) support.
+* Support for writing test code in any programming language. See [Test Code](http://getgauge.io/documentation/user/current/test_code/index.html) for currently supported languages.
+* A modular architecture with [plugin](http://getgauge.io/documentation/user/current/plugins/index.html) support.
 * Consistency across language implementations.
 
 ## Why Gauge?
 
-Certain features of Gauge makes it stand unique amongst others. 
+Certain features of Gauge makes it stand unique amongst others.
 
 *	Consistent Cross Platform/Language Support
 *       Business Language Tests : Supports the concept of executable documentation
 *	Open Source, so it could be shared freely and improved by others as well
 *	Simple, Flexible and Rich Syntax
 *	Helps you create Maintainable and Understandable test suites
-*	Extensible through [Plugins](http://getgauge.io/documentation/user/current/plugins/README) and Hackable
+*	Extensible through [Plugins](http://getgauge.io/documentation/user/current/plugins/index) and Hackable
 *	Supports External Data Sources
 *	IDE Support
 
 ## Get started quickly
 
-* Get gauge installers from the [download page](http://getgauge.io/download.html).
+* Get gauge installers from the [download page](http://getgauge.io/get-started/index.html).
 * [Create a gauge project](http://getgauge.io/documentation/user/current/getting_started/creating_a_gauge_project.html)
-* [Execute Specifications](http://getgauge.io/documentation/user/current/execution/README.html)
-* [Get IDE integration](http://getgauge.io/documentation/user/current/ide_support/README.html).
+* [Execute Specifications](http://getgauge.io/documentation/user/current/execution/index.html)
+* [Get IDE integration](http://getgauge.io/documentation/user/current/ide_support/index.html).
 
 ## Find out more
 
@@ -51,4 +51,3 @@ Check out the **[Talk to us] (http://github.com/getgauge/gauge/wiki/Talk-to-us)*
 [setup]:https://github.com/getgauge/gauge/wiki/Setting-up-Gauge
 [roadmap]:http://github.com/getgauge/gauge/wiki/Product-Roadmap
 [contributing]:http://github.com/getgauge/gauge/wiki/Contributing
-
