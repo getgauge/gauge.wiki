@@ -1,4 +1,4 @@
-Following is the list of parse errors in Gauge
+Following is the list of parse errors in Gauge: 
 
 * **Fail to read concept file**
 * **Step is not defined inside a concept heading**
