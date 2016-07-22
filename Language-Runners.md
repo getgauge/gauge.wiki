@@ -14,6 +14,7 @@
 | Step alias             | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Data stores            | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 | Custom Report Messages | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
+| Continue on Failure    | Yes       | Yes     | Yes       | Yes         | Yes     | -       | -         |
 
 [1]: https://github.com/getgauge/gauge-java
 [2]: https://github.com/getgauge/gauge-csharp
