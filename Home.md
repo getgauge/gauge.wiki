@@ -8,7 +8,7 @@ Some of its key features include:
 
 * A rich markup based on [markdown](https://en.wikipedia.org/wiki/Markdown)
 * Support for writing test code in any programming language. See [Test Code](http://getgauge.github.io/documentation/user/current/test_code/index.html) for currently supported languages.
-* A modular architecture with [plugin](http://getgauge.io/documentation/user/current/plugins/index.html) support.
+* A modular architecture with [plugin](https://docs.getgauge.io/plugins.html) support.
 * Consistency across language implementations.
 
 ## Why Gauge?
@@ -20,7 +20,7 @@ Certain features of Gauge makes it stand unique amongst others.
 *	Open Source, so it could be shared freely and improved by others as well
 *	Simple, Flexible and Rich Syntax
 *	Helps you create Maintainable and Understandable test suites
-*	Extensible through [Plugins](http://getgauge.github.io/documentation/user/current/plugins/index) and Hackable
+*	Extensible through [Plugins](https://docs.getgauge.io/plugins.html) and Hackable
 *	Supports External Data Sources
 *	IDE Support
 
