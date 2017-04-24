@@ -1,1 +1,0 @@
-Gauge is an open source project, sponsored by ThoughtWorks Inc. under the GPL License, Version 3.0.

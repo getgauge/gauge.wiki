@@ -1,1 +1,0 @@
-| [Home - About Gauge](https://github.com/getgauge/gauge/wiki) | [Technical Docs](http://getgauge.github.io/documentation/user/current/getting_started/creating_a_gauge_project.html) | [Setup Guide](https://github.com/getgauge/gauge/wiki/Setting-up-Gauge) | [Talk to us](https://github.com/getgauge/gauge/wiki/Talk-to-us) | 
