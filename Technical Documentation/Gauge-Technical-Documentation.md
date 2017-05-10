@@ -1,5 +1,3 @@
-![gauge](Gauge-Logo.png)
-
 # Gauge Technical Documentation
 
 Welcome to the technical documentation of Gauge. This wiki contains references/resources to build Gauge (and its plugins from source), and also explains some concepts on which the Gauge ecosystem is built on.
