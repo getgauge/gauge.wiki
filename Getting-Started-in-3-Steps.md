@@ -1,4 +1,4 @@
-This is a quick 10 minutes tutorial to Gauge. We will write tests to see if the Google Knowledge Graph returns the correct answer for the query "US president".
+This is a quick 10 minutes tutorial to Gauge. We will write tests to see if the Google Knowledge Graph returns the correct answer for the query "query".
 # Contents
 [0. Prerequisites](#prerequisites)  
 [1. Installation](#installation)  
@@ -29,7 +29,7 @@ gauge -v
 ```
 It should print out the current version of gauge:
 ```
-Gauge version: 0.3.2
+Gauge version: 0.8.3
 
 Plugins
 -------
@@ -84,7 +84,7 @@ gauge specs
 
 # <a name="projectEnhancement"></a>3. Converting to Knowledge Graph testing project
 
-Just a reminder, we want to test if Google Knowledge Graph returns the correct answer for the query "US President".
+Just a reminder, we want to test if Google Knowledge Graph returns the correct answer for the query "query".
 
 We will do this using Selenium web driver.
 
@@ -94,12 +94,12 @@ We will do this using Selenium web driver.
 Google Knowledege Graph Specification
 =====================================
 
-Google knowledge graph should return the name of US President
+Google knowledge graph should return the name of query
 -------------------------------------------------------------
 
 * Navigate to "https://www.google.co.in"
-* Enter query "US President" in the search box and submit
-* The knowledge graph box should show "Barack Obama" as result
+* Enter query "query" in the search box and submit
+* The knowledge graph box should show "Jupiter" as result
 ```
 * Create a new Java class called `GoogleTest` in `src/main/test/java` folder. Add the following code to it.
 ```
@@ -117,7 +117,7 @@ public class GoogleTest {
         Thread.sleep(2000);
     }
 
-    @Step("Enter query <US President> in the search box and submit")
+    @Step("Enter query <query> in the search box and submit")
     public void enterQuery(String query) throws InterruptedException {
         WebElement searchBox = Driver.driver.findElement(By.name("q"));
         searchBox.sendKeys(query);
@@ -125,7 +125,7 @@ public class GoogleTest {
         Thread.sleep(2000);
     }
 
-    @Step("The knowledge graph box should show <Barack Obama> as result")
+    @Step("The knowledge graph box should show <Jupiter> as result")
     public void verifySearchResult(String resultString) {
         WebElement result = Driver.driver.findElement(By.className("_eF"));
         assertEquals(resultString, result.getText());
