@@ -1,4 +1,4 @@
-![gauge](/Gauge-Logo.png)
+![gauge](/getgauge/gauge/raw/master/Gauge-Logo.png)
 
 # Gauge
 
