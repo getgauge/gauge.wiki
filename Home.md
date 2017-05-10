@@ -1,7 +1,5 @@
 ![gauge](/getgauge/gauge/raw/master/Gauge-Logo.png)
 
-# Gauge
-
 Welcome to Gauge Wiki.
 
 1. [User Documentation](https://docs.getgauge.io)
