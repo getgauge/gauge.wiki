@@ -1,4 +1,4 @@
-![gauge](Gauge-Logo.png)
+![gauge](/Gauge-Logo.png)
 
 # Gauge
 
