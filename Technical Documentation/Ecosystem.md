@@ -42,13 +42,14 @@ A language runner can invoke [gauge_screenshot](https://github.com/getgauge/gaug
 
 ## Language runners
 
-    Enables gauge support for a specific language. Below is a list of all currently supported language runners.
-    * [Java](https://github.com/getgauge/gauge-java)
-    * [C#](https://github.com/getgauge/gauge-csharp)
-    * [Ruby](https://github.com/getgauge/gauge-ruby)
-    * [Javascript](https://github.com/getgauge-contrib/gauge-js)
-    * [Python](https://github.com/kashishm/gauge-python)
-    * [Golang](https://github.com/getgauge-contrib/gauge-go)
+Enables gauge support for a specific language. Below is a list of all currently supported language runners.
+
+* [Java](https://github.com/getgauge/gauge-java)
+* [C#](https://github.com/getgauge/gauge-csharp)
+* [Ruby](https://github.com/getgauge/gauge-ruby)
+* [Javascript](https://github.com/getgauge-contrib/gauge-js)
+* [Python](https://github.com/kashishm/gauge-python)
+* [Golang](https://github.com/getgauge-contrib/gauge-go)
 
 > Notes:
 Javascript, Python and Golang are community contributed/maintained language runners.
@@ -56,18 +57,18 @@ Javascript, Python and Golang are community contributed/maintained language runn
 
 ## Reporting plugins
 
-    The summary of the test result can be viewed in the following formats
-    * [Html](https://github.com/getgauge/html-report)
-    * [Xml](https://github.com/getgauge/xml-report)
+The summary of the test result can be viewed in the following formats
+* [Html](https://github.com/getgauge/html-report)
+* [Xml](https://github.com/getgauge/xml-report)
 
-    There is also another reporting plugin that does not relate to test results, rather helps users visualize their test suite.
-    * [Spectacle](https://github.com/getgauge/spectacle)
+There is also another reporting plugin that does not relate to test results, rather helps users visualize their test suite.
+* [Spectacle](https://github.com/getgauge/spectacle)
 
 ## IDE Plugins
 
-    Enables gauge support in IDE. Below is the list of all supported IDEs.
-    * [IntelliJ](https://github.com/getgauge/Intellij-Plugin)
-    * [Visual Studio C#](https://github.com/getgauge/gauge-visualstudio)
+Enables gauge support in IDE. Below is the list of all supported IDEs.
+* [IntelliJ](https://github.com/getgauge/Intellij-Plugin)
+* [Visual Studio C#](https://github.com/getgauge/gauge-visualstudio)
 
 ## Gauge-repository
     This repository contains the meta-data of language runner and reporting plugins which is used during installation and upgrades.
@@ -88,17 +89,13 @@ There is also a [nightly repository](https://github.com/getgauge/gauge-nightly-r
 
     Repository - https://github.com/getgauge/gauge-mvn-archetypes
 
-##Gauge Examples
+## Gauge Examples
 
-    * [gauge-example-java](https://github.com/getgauge/gauge-example-java) - a sample project illustrating Gauge features using webdriver
-
-    * [gauge-example-groovy](https://github.com/getgauge/gauge-example-groovy) - a sample project, illustrating test automation using Gauge, with Groovy support.
-
-    * [gauge-example-ruby](https://github.com/getgauge/gauge-example-ruby) - a sample project, illustrating test automation using Gauge, with ruby support.
-
-    * [gauge-example-csharp](https://github.com/getgauge/gauge-example-csharp) - a sample project illustrating Gauge features, using C#
-
-    * [gauge-example-sahi](https://github.com/getgauge/gauge-example-sahi) - A sample project illustrating Gauge features using sahi to run browser tests.
+* [gauge-example-java](https://github.com/getgauge/gauge-example-java) - a sample project illustrating Gauge features using webdriver
+* [gauge-example-groovy](https://github.com/getgauge/gauge-example-groovy) - a sample project, illustrating test automation using Gauge, with Groovy support.
+* [gauge-example-ruby](https://github.com/getgauge/gauge-example-ruby) - a sample project, illustrating test automation using Gauge, with ruby support.
+* [gauge-example-csharp](https://github.com/getgauge/gauge-example-csharp) - a sample project illustrating Gauge features, using C#
+* [gauge-example-sahi](https://github.com/getgauge/gauge-example-sahi) - A sample project illustrating Gauge features using sahi to run browser tests.
 
 ## Gauge User Documentation
     
