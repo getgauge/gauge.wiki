@@ -21,4 +21,4 @@
 17. [Gauge ordering of specs](0017-gauge-ordering-of-specs)
 18. [Vendor gauge dependencies](0018-vendor-gauge-dependencies)
 19. [Remove grpc from gauge](0019-remove-grpc-from-gauge)
-20. [Remove CriticalErros from ParseResukt](0020-remove-critical-errors-from-parseresult)
+20. [Remove CriticalErros from ParseResult](0020-remove-critical-errors-from-parseresult)
