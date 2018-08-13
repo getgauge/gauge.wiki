@@ -1,8 +1,6 @@
-** Project Management **
+**Project Management**
+* [[Monthly Plans]]
 
-[[Monthly Plans]]
-
-** Documentation **
-
-[Technical Documentation](Gauge-Technical-Documentation)  
-[User Documentation](https://docs.getgauge.io)  
+**Documentation**
+* [Technical Documentation](Gauge-Technical-Documentation)  
+* [User Documentation](https://docs.getgauge.io)  
