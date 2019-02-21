@@ -46,13 +46,14 @@ Enables gauge support for a specific language. Below is a list of all currently 
 
 * [Java](https://github.com/getgauge/gauge-java)
 * [C#](https://github.com/getgauge/gauge-csharp)
+* [.Net Core](https://github.com/getgauge/gauge-dotnet)
 * [Ruby](https://github.com/getgauge/gauge-ruby)
 * [Javascript](https://github.com/getgauge-contrib/gauge-js)
 * [Python](https://github.com/kashishm/gauge-python)
 * [Golang](https://github.com/getgauge-contrib/gauge-go)
 
 > Notes:
-Javascript, Python and Golang are community contributed/maintained language runners.
+Golang plugin is community contributed/maintained language runner.
 
 
 ## Reporting plugins
@@ -60,6 +61,9 @@ Javascript, Python and Golang are community contributed/maintained language runn
 The summary of the test result can be viewed in the following formats
 * [Html](https://github.com/getgauge/html-report)
 * [Xml](https://github.com/getgauge/xml-report)
+
+The test execution status can viewed in realtime using the following plugin,
+* [Flash](https://github.com/getgauge/flash)
 
 There is also another reporting plugin that does not relate to test results, rather helps users visualize their test suite.
 * [Spectacle](https://github.com/getgauge/spectacle)
@@ -69,6 +73,7 @@ There is also another reporting plugin that does not relate to test results, rat
 Enables gauge support in IDE. Below is the list of all supported IDEs.
 * [IntelliJ](https://github.com/getgauge/Intellij-Plugin)
 * [Visual Studio C#](https://github.com/getgauge/gauge-visualstudio)
+* [Visual Studio Code](https://github.com/getgauge/gauge-vscode)
 
 ## Gauge-repository
     This repository contains the meta-data of language runner and reporting plugins which is used during installation and upgrades.
@@ -90,18 +95,14 @@ There is also a [nightly repository](https://github.com/getgauge/gauge-nightly-r
     Repository - https://github.com/getgauge/gauge-mvn-archetypes
 
 ## Gauge Examples
+There are many different example test suites mostly maintained in [this](https://github.com/getgauge-examples) github organization.
 
-* [gauge-example-java](https://github.com/getgauge/gauge-example-java) - a sample project illustrating Gauge features using webdriver
-* [gauge-example-groovy](https://github.com/getgauge/gauge-example-groovy) - a sample project, illustrating test automation using Gauge, with Groovy support.
-* [gauge-example-ruby](https://github.com/getgauge/gauge-example-ruby) - a sample project, illustrating test automation using Gauge, with ruby support.
-* [gauge-example-csharp](https://github.com/getgauge/gauge-example-csharp) - a sample project illustrating Gauge features, using C#
-* [gauge-example-sahi](https://github.com/getgauge/gauge-example-sahi) - A sample project illustrating Gauge features using sahi to run browser tests.
 
 ## Gauge User Documentation
     
     Python+Sphinxdoc is used to edit and contribute to the documentation.
 
-    Repository - https://github.com/getgauge/getgauge.github.io)
+    Repository - https://github.com/getgauge/docs.gauge.org)
 
-[Set-up](set-up/README.md) will help you get started...
+[Set-up](Setup.md) will help you get started...
 
