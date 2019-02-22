@@ -13,7 +13,7 @@ Gauge Language and Reporting plugins can be installed via
 
 The plugins are installed under a versioned directory, which allows one target machine to have multiple versions of the same plugin installed. Gauge would pick the highest version compatible with the current Gauge version.
 
-![install](install.png)
+![install](images/install.png)
 
 Gauge does following things, when `gauge --install <plugin>` is run
 1. Gauge asks Plugin Repository to give `<plugin>-install.json`.
