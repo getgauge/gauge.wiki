@@ -2,7 +2,7 @@
 
 There are different Request/Response for Language, Reporting and IDE Plugins.
 
-![api](api.png)
+![api](images/api.png)
 
 The following sections details out Requests/Responses for different category of plugins.
 
