@@ -1,7 +1,7 @@
 # Gauge Setup
 
 Gauge can be installed by
-* [Downloading Executables](http://getgauge.io/get-started/index.html)
+* [Downloading Executables](https://gauge.org/getting-started-guide/we-start/index.html)
 * Building from source
 
 
@@ -21,19 +21,10 @@ Ensure golang dev environment is setup. [GOPATH](https://golang.org/doc/code.htm
   git submodule update
 ```
 
-* Gauge uses [godep](https://github.com/tools/godep) to manage Go dependencies.
-Install godep by running 
-
-````
-go get github.com/tools/godep
-````
-
-* To fetch all dependencies, in the gauge repository run
-
-````
-go get github.com/tools/godep
-godep restore
-````
+Fetch all dependencies using
+```
+  go get ./...
+```
 
 ### Building
 
@@ -78,8 +69,6 @@ go run build/make.go --install --prefix CUSTOM_PATH
 go run build\make.go --install --prefix CUSTOM_PATH
 ````
 
-Set environment variable GAUGE_ROOT to the CUSTOM_PATH
-
 ## Initializing a project
 
 In an empty directory initialize a gauge project based on required language.
@@ -119,42 +108,25 @@ Below are the type of plugins present in Gauge :
     - [Java](https://github.com/getgauge/gauge-java/blob/master/README.md)
     - [CSharp](https://github.com/getgauge/gauge-csharp/blob/master/README.MD)
     - [Ruby](https://github.com/getgauge/gauge-ruby/blob/master/README.md)
+    - [JavaScript](https://github.com/getgauge/gauge-js/blob/master/README.md)
+    - [Python](https://github.com/getgauge/gauge-python/blob/master/README.md)
+    - [.Net Core](https://github.com/getgauge/gauge-dotnet/blob/master/README.md)
 
 * Reporting Plugins
     - [HTML-Report](https://github.com/getgauge/html-report/blob/master/README.md)
     - [XML-Report](https://github.com/getgauge/xml-report/blob/master/README.md)
+    - [Flash](https://github.com/getgauge/flash/blob/master/README.md)
 
 * Documentation Plugins
     - [Spectacle](https://github.com/getgauge/spectacle/blob/master/README.md)
+
 * IDE Plugins
-    - [Intellij Gauge Plugin](https://github.com/getgauge/Intellij-Plugin/)
-    - [Visual Studio Gauge Plugin](https://github.com/getgauge/gauge-visualstudio)
+    - [Intellij Gauge Plugin](https://github.com/getgauge/Intellij-Plugin/blob/master/README.md)
+    - [Visual Studio Gauge Plugin](https://github.com/getgauge/gauge-visualstudio/blob/master/README.md)
+    - [Visual Studio Code Gauge Plugin](https://github.com/getgauge/gauge-vscode/blob/master/README.md)
 
 * Other Plugins
-    - [Maven Plugin](https://github.com/getgauge/gauge-maven-plugin)
+    - [Maven Plugin](https://github.com/getgauge/gauge-maven-plugin/blob/master/README.md)
 
-## Language Plugins
-
-Refer to individual project README for instruction to setup, build and test the plugins.
-
-## Reporting Plugins
 
 Refer to individual project README for instruction to setup, build and test the plugins.
-
-## Documentation Plugins
-
-### Spectacle
-
-Refer to individual project README for instruction to setup, build and test the plugins.
-
-## IDE Plugins
-
-### Intellij IDEA
-
-This plugin helps to create and execute Gauge project in IntelliJ.
-
-Refer to the [Dev Guide](https://github.com/getgauge/Intellij-Plugin/blob/master/devguide.md) and for pointers and instructions.
-
-### Visual Studio
-
-[TODO]
