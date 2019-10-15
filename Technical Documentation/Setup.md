@@ -1,7 +1,7 @@
 # Gauge Setup
 
 Gauge can be installed by
-* [Downloading Executables](https://gauge.org/getting-started-guide/we-start/index.html)
+* [Downloading Executables](https://docs.gauge.org/getting_started/installing-gauge.html)
 * Building from source
 
 
@@ -69,4 +69,4 @@ go run build/make.go --install --prefix CUSTOM_PATH
 go run build\make.go --install --prefix CUSTOM_PATH
 ````
 
-Refer [here](https://docs.gauge.org/latest/installation.html) for more information on installing plugins, initializing a project, other installation methods etc.
+Refer [here](https://docs.gauge.org/getting_started/installing-gauge.html) for more information on installing plugins, initialising a project, other installation methods etc.
