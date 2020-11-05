@@ -1,146 +1,29 @@
 # API
 
-There are different Request/Response for Language, Reporting and IDE Plugins.
+There are different Request/Response for Language, Reporting and IDE Plugins. The services are in [here](https://github.com/getgauge/gauge-proto/blob/master/services.proto)
 
-![api](images/api.png)
 
 The following sections details out Requests/Responses for different category of plugins.
 
 ## Language Plugin
-Gauge will send requests to Language Plugin and Language Plugin will perform actions based on request and send the response back.
 
-#### Execute hooks (when requested to)
-
-|Request                    |Purpose                      |Response                 |
-     |---------------------------|-----------------------------|-------------------------|
-     |`ExecutionStarting`        |Execute `BeforeSuite` Hooks   |`ExecutionStatusResponse`|
-     |`ExecutionEnding`          |Execute `AfterSuite` Hooks    |`ExecutionStatusResponse`|
-     |`SpecExecutionStarting`    |Execute `BeforeSpec` Hooks    |`ExecutionStatusResponse`|
-     |`SpecExecutionEnding`      |Execute `AfterSpec` Hooks     |`ExecutionStatusResponse`|
-     |`ScenarioExecutionStarting`|Execute `BeforeScenario` Hooks|`ExecutionStatusResponse`|
-     |`ScenarioExecutionEnding`  |Execute `AfterScenario` Hooks |`ExecutionStatusResponse`|
-     |`StepExecutionStarting`    |Execute `BeforeStep` Hooks    |`ExecutionStatusResponse`|
-     |`StepExecutionEnding`      |Execute `AfterStep` Hooks     |`ExecutionStatusResponse`|
-
-#### Execute method corresponding to a step
-
-|Request      |Purpose                               |Response                 |
-     |-------------|--------------------------------------|-------------------------|
-     |`ExecuteStep`|Execute method corresponding to a step|`ExecutionStatusResponse`|
-
-#### Refactor method signatures with changes defined by Gauge
-
-|Request      |Purpose                               |Response                 |
-     |-------------|--------------------------------------|-------------------------|
-     |`StepNameRequest`|Request for step text present in the implementaion for a Step.|`StepNameResponse`|
-     |`RefactorRequest`|Refactors the method signature and the step text|`RefactorResponse`|
-
-#### Read/write to datastore
-
-|Request                |Purpose                            |Response                 |
-     |-----------------------|-----------------------------------|-------------------------|
-     |`SuiteDataStoreInit`   |initialize Suite level DataStore.  |`ExecutionStatusResponse`|
-     |`SpecDataStoreInit`    |initialize Spec level DataStore    |`ExecutionStatusResponse`|
-     |`ScenarioDataStoreInit`|initialize Scenario level DataStore|`ExecutionStatusResponse`|
-*All Data Stores should be cleared at their respective levels.*
-
-#### Holds reference to Step text and Method / execution block.
-
-|Request              |Purpose                                                                |Response              |
-     |---------------------|-----------------------------------------------------------------------|----------------------|
-     |`StepNamesRequest`   |Get all the step names present in the implementaion side.              |`StepNamesResponse`   |
-     |`StepValidateRequest`|To check if there is an implementation defined for the given Step Text.|`StepValidateResponse`|
-
-#### ShutDown after Execution.
-
-|Request             |Purpose                      |Response|
-     |--------------------|-----------------------------|--------|
-     |`KillProcessRequest`|Tells the runner to shutdown.|   -     |
-
-#### Send Response when a unsupported message request is sent.
-
-|Request             |Purpose                      |Response|
-     |--------------------|-----------------------------|--------|
-     |Unknown Request|Request not supported by plugin.|   `UnsupportedMessageResponse`     |
+Gauge will make gRPC calls with request as parameters and Language Plugin will perform actions based on request and return the response back.
 
 
 ## Reporting Plugin
-Gauge will send messages to Reporting Plugin at the end of execution and Reporting Plugin will recieve the message and perform action.
 
-#### Get the result after ececution
+Gauge will keep notifying the reporting plugins about the current execution status by making gRPC calls at various stages. The plugin can use this information create live report, or store the inforamtion and generatestatic report at the end of the execution. Gauge also make an call with accumulated result at the end of the execution so that, the plugins do not have to do this. Plugins which only intenrested in the end result cvan just use that call to get the result and convert it into desired reporting format,
 
-|Request             |Purpose                      |Response|
-     |--------------------|-----------------------------|--------|
-     |`SuiteExecutionResult`|Structure representing the result of entire Suite execution.|   -     |
-
-
-#### ShutDown after Execution.
-
-|Request             |Purpose                      |Response|
-     |--------------------|-----------------------------|--------|
-     |`KillProcessRequest`|Tells the plugin to shutdown.|   -     |
+[html-report](https://github.com/getgauge/html-report) and [xml-report](https://github.com/getgauge/xml-report) are example of static reporter. Where as [Flash](https://github.com/getgauge/flash) is an example of a live reporting plugin.
 
 ## IDE Plugin
 
-IDE Plugin will send requests to Gauge and Gauge will perform actions based on request and send the response back.
+Gauge can be lauched as LSP(Language Server Protocol) Server. Ant IDE which has support for LSP cleint can run gauge as daemon and connect to the lsp server to provide IDE features. Read more about [Language Server Protocol](https://langserver.org/)
 
-#### Autocomplete
-
-|Request                |Purpose                                              |Response                |
-     |-----------------------|-----------------------------------------------------|------------------------|
-     |`GetAllStepRequest`    |Fetches all the steps in the gauge project as a list.|`GetAllStepResponse`    |
-     |`GetAllConceptsRequest`|Fetches all the concepts in the gauge project as a list.|`GetAllConceptsResponse`|
-
-*Combine the results of the above requests to show all the steps and concepts present in gauge project.*
-
-#### Format Specification.
-
-|Request             |Purpose                      |Response|
-     |--------------------|-----------------------------|--------|
-     |`FormatSpecsRequest`|Request contains list of spec file names to format, Response will contain errors & warnings occurred on formatting.|`FormatSpecsResponse`|
-
-#### Gets language plugin libs location.
-
-|Request                          |Purpose                                                        |Response                          |
-     |---------------------------------|---------------------------------------------------------------|----------------------------------|
-     |`GetLanguagePluginLibPathRequest`|Request to get the location of language plugin's Lib directory.|`GetLanguagePluginLibPathResponse`|
-
-#### Get Gauge Installation Path
-
-|Request                     |Purpose                                                     |Response                     |
-     |----------------------------|------------------------------------------------------------|-----------------------------|
-     |`GetInstallationRootRequest`|Request to get the Root Directory of the Gauge installation.|`GetInstallationRootResponse`|
-
-#### Get Project Root
-
-|Request                     |Purpose                                                     |Response                     |
-     |----------------------------|------------------------------------------------------------|-----------------------------|
-     |`GetProjectRootRequest`|Request to get the Root Directory of the project.|`GetProjectRootResponse`|
-
-#### Refactoring
-
-|Request                    |Purpose                                                   |Response                    |
-     |---------------------------|----------------------------------------------------------|----------------------------|
-     |`PerformRefactoringRequest`|request to gauge to perform a step name refactoring on the project.|`PerformRefactoringResponse`|
-
-#### Extract to Concept
-
-|Request                |Purpose                                           |Response                |
-     |-----------------------|--------------------------------------------------|------------------------|
-     |`ExtractConceptRequest`|Request to perform Extract to Concept refactoring.|`ExtractConceptResponse`|
-
-#### Get Parsed Step
-
-|Request              |Purpose                                                                          |Response              |
-     |---------------------|---------------------------------------------------------------------------------|----------------------|
-     |`GetStepValueRequest`|Gets the step value which contains param, parsed text for a particular step name.|`GetStepValueResponse`|
-
-#### Get Specs in Project
-
-|Request             |Purpose                                                                                                   |Response             |
-     |--------------------|----------------------------------------------------------------------------------------------------------|---------------------|
-     |`GetAllSpecsRequest`|Request to get all Specs in the project and returns a collection of Specs that are defined in the project.|`GetAllSpecsResponse`|
+[gauge-vscode](https://github.com/getgauge/gauge-vscode) is an example of and IDE plugin which add IDE features for Gauge in [Visual Studio Code](https://code.visualstudio.com/).
 
 ## Documentation Plugin
 
-[TODO]
+Guage supports a diffrenet kind of plugin, which can generate documentation from the Gauge Specification into desired format. Currently gauge has a official plugin call `spectacle` which converts gauge specification into HTML pages, and provide add additional features on the generated HTML such as filtering, searching etc.
+
+When invoked the documation plugin start as gRPC server, gauge connects to it an make gRPC call passing all information about the specification in the current project. Then plugin can convert it into desired format.
