@@ -54,12 +54,6 @@ Gauge allows one to write implementations in multiple languages, and this is mad
         "linux": [],
         "darwin": []
     },
-    // Commands to invoke for init phase of the plugin
-    "init": {
-        "windows": [],
-        "linux": [],
-        "darwin": []
-    },
     // Commands to execute pre-uninstallation
     "preUnInstall": {
         "windows": [],
@@ -119,35 +113,23 @@ This class of plugins exist to generate various formats of human readable/easy t
 
 # Communication
 
-Gauge and Runners exchange data using one of the below:
+Gauge and Plugins (except IDE plugins) exchange data using [gRPC](https://grpc.io/) :
 
-- Command line arguments: Gauge tells the runner to run `Setup` or `Start` phase by passing in `--setup` or `--start` argument respectively, while invoking the runner.
-- Environment Variables: Used to exchange configuration properties. Gauge loads all values in `default.properties` as well as `environment.properties` from the project environment, and passes these to the Runner.
-- `GAUGE_INTERNAL_PORT` : This environment variable holds a TCP port, which Gauge and the Runner exchange [core messages](https://github.com/getgauge/gauge-proto/blob/master/doc/gauge-proto-doc.md#messages.proto).
-- `GAUGE_API_PORT`: This environment variable holds a TCP port, which Gauge and the Runner exchange [api messages](https://github.com/getgauge/gauge-proto/blob/master/doc/gauge-proto-doc.md#api.proto).
+- Gauge runs the plugin binary as a sub process with giving `--start` flag.
+- Runner starts a gRPC server and prints the port on the stdout
+- Gauge extract the port from the stdout and connect to it as a gRPC cleint
+- Gauge make gRPC calls with request and get the response
 
-The data passed via TCP use [Protocol Buffers](https://developers.google.com/protocol-buffers/).
+The data passed via gRPC use [Protocol Buffers](https://developers.google.com/protocol-buffers/).
 
 
 # Execution
 
 Gauge execution can be one of the three types as mentioned below.
 
-### Setup
-This phase of execution initializes a new Gauge project. The setup consists of below sequence of steps:
-- Gauge checks if the plugin for the specified language is installed.
-- If plugin isn't installed, it queries the Gauge-Repository to see if there is a plugin available
-- Throws out an error if an invalid language is specified
-- Gauge installs the language runner plugin if it isn't installed already
-- Copies Gauge specific files, `manifest.json`, `hello_world.spec` etc.
-- Invokes the runner with a `--setup` flag.
-- Runner responds to command line argument
-- Runner the copies the language specific files.
-
-> Currently there is only one template that is copied over, but there are [plans to add more templates](https://github.com/getgauge/gauge/issues/89).
-
 ### Scan
-This phase is implicit. This happens as a pre-requisite to running specifications. The Runner is invoked with a `--start` flag, which the Runner responds to by:
+This phase is implicit. This happens as a pre-requisite to running specifications. 
+
 - Building the target project (when required)
 - Scan and build a cache of Types, Step Implementations and Hook implementations.
 - Wait for execution requests.
@@ -196,8 +178,7 @@ Datastore is a way for the tests to exchange data. Datastores are basically a ke
 - check version compatibility
 
 - init project
- - Copy common files
- - Send Runner an `init` request
+ - Download templates from github and extract.
 
 - Loads environment
 
@@ -219,12 +200,8 @@ Datastore is a way for the tests to exchange data. Datastores are basically a ke
  - send refactor request to language runner
 
 - daemonized run
-
-- expose API with helpers for plugins
- - all steps in project
- - all concepts in the project
- - parse step/spec to parameterized value
-
+    - run as a server which uses Language Server Protocol,
+    - IDE plugins can then connect to this and provide IDE features
 - Console report
 
 ## Plugins
@@ -233,7 +210,6 @@ Datastore is a way for the tests to exchange data. Datastores are basically a ke
  - Execute method corresponding to a step
   - send execution response back to Gauge
  - Refactor method signatures with changes defined by Gauge
- - Initialize a project with template
  - Read/write to datastore (currently, datastore is intra process, hence parallel processes cannot use a shared datastore)
  - Holds reference to Step text and Method / execution block.
 
@@ -243,7 +219,7 @@ Datastore is a way for the tests to exchange data. Datastores are basically a ke
 #### Reporters
    - HTML Report (via plugin)
 
-#### IDE (Intellij, Visual Studio, Eclipse)
+#### IDE (Visual Studio Code)
    - Syntax highlighting
    - Autocomplete
    - Goto definition

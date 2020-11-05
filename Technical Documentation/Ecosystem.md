@@ -11,7 +11,8 @@ Repository - https://github.com/getgauge
 
 ## Gauge-proto
 
-This is a repository which contains the [google protobuf](https://github.com/google/protobuf) messages. It contains the `.proto` files that defines contracts between plugins and gauge core.
+This is a repository which contains the [google protobuf](https://github.com/google/protobuf) messages and [gRPC](grpc.io) Services. It contains the `.proto` files that defines contracts between plugins and gauge core.
+
 Several components uses this repository as a sub module. The Protocol Buffer tooling helps generate code stubs that corresponds to the messages in various languages.
 
 Repository: https://github.com/getgauge/gauge-proto
