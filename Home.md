@@ -3,8 +3,7 @@
 Welcome to Gauge Wiki.
 
 
-1. [Frequently asked questions](frequently-asked-questions)
-2. [User Documentation](https://docs.gauge.org)
-3. [Technical Documentation](Gauge-Technical-Documentation)
-4. [List of Parse Errors](Parse-Errors)
-5. [Architecture Decision Records](ADR)
+* [User Documentation](https://docs.gauge.org)
+* [Technical Documentation](Gauge-Technical-Documentation)
+* [List of Parse Errors](Parse-Errors)
+* [Architecture Decision Records](ADR)
