@@ -7,7 +7,7 @@ Repository - https://github.com/getgauge
 
 **Requirements**
 
-    - Golang
+- [Golang](https://golang.org)
 
 ## Gauge-proto
 
@@ -26,7 +26,7 @@ Repository - https://github.com/getgauge/common)
 
 **Requirements**
 
-    - Golang
+- [Golang](https://golang.org)
 
 ## Gauge Screenshot
 
@@ -36,7 +36,7 @@ Repository - https://github.com/getgauge/gauge_screenshot)
 
 **Requirements**
 
-    - Golang
+- [Golang](https://golang.org)
 
 > Note 
 A language runner can invoke [gauge_screenshot](https://github.com/getgauge/gauge_screenshot) or a custom_implementation to take screen shots on failure.
